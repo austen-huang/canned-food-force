@@ -1,0 +1,248 @@
+:root {
+  --orange: #e85d04;
+  --dark-orange: #c44d00;
+  --cream: #fff8f0;
+  --navy: #1b263b;
+  --white: #ffffff;
+  --gray: #f0ebe3;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "DM Sans", sans-serif;
+  background-color: var(--white);
+  color: var(--navy);
+  line-height: 1.6;
+  scroll-snap-type: y mandatory;
+  overflow-y: scroll;
+}
+
+h1, h2, h3 {
+  font-family: "DM Serif Display", serif;
+  font-weight: 400;
+}
+
+/* Header */
+header {
+  background-color: var(--orange);
+  color: var(--white);
+  padding: 1.25rem 0;
+  text-align: center;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 20;
+  transition: top 0.3s ease;
+}
+
+.header-inner .logo {
+  font-family: "DM Serif Display", serif;
+  font-size: 1.75rem;
+}
+
+header p {
+  font-size: 0.95rem;
+  opacity: 0.9;
+  margin-top: 0.25rem;
+}
+
+/* Nav */
+nav {
+  background: var(--dark-orange);
+  padding: 0.75rem 0;
+  text-align: center;
+  position: fixed;
+  top: 76px;
+  width: 100%;
+  z-index: 15;
+  transition: top 0.3s ease;
+}
+
+nav a {
+  color: var(--white);
+  text-decoration: none;
+  margin: 0 1rem;
+  font-weight: 600;
+  font-size: 0.95rem;
+  transition: opacity 0.2s ease;
+}
+
+nav a:hover {
+  opacity: 0.75;
+}
+
+/* Main */
+main {
+  margin-top: 1rem;
+}
+
+section {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  scroll-snap-align: start;
+  text-align: center;
+  padding: 6rem 10% 3rem;
+}
+
+section:nth-of-type(odd) {
+  background-color: var(--white);
+}
+
+section:nth-of-type(even) {
+  background-color: var(--cream);
+}
+
+/* Hero */
+.hero {
+  background: linear-gradient(135deg, rgba(232, 93, 4, 0.92), rgba(196, 77, 0, 0.88)),
+    url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.08'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+  color: var(--white);
+}
+
+.hero h1 {
+  font-size: clamp(2.5rem, 8vw, 5rem);
+  margin-bottom: 1rem;
+}
+
+.hero p {
+  font-size: clamp(1.1rem, 2.5vw, 1.5rem);
+  max-width: 650px;
+  margin: 0 auto;
+  opacity: 0.95;
+}
+
+h2 {
+  font-size: clamp(2rem, 5vw, 3rem);
+  margin-bottom: 1.25rem;
+  color: var(--orange);
+}
+
+section p {
+  font-size: 1.15rem;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+/* Stats */
+.stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  justify-content: center;
+  margin-top: 1.5rem;
+}
+
+.stat {
+  display: flex;
+  flex-direction: column;
+  min-width: 140px;
+}
+
+.stat-number {
+  font-family: "DM Serif Display", serif;
+  font-size: 2.75rem;
+  color: var(--orange);
+  line-height: 1.1;
+}
+
+.stat-label {
+  font-size: 0.95rem;
+  color: var(--navy);
+  opacity: 0.8;
+}
+
+/* Cards */
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  justify-content: center;
+  margin-top: 1.5rem;
+  max-width: 900px;
+}
+
+.card {
+  background: var(--white);
+  border: 1px solid var(--gray);
+  border-radius: 12px;
+  padding: 1.75rem;
+  flex: 1 1 240px;
+  max-width: 280px;
+  text-align: left;
+  box-shadow: 0 4px 12px rgba(27, 38, 59, 0.06);
+}
+
+.card h3 {
+  color: var(--orange);
+  font-size: 1.35rem;
+  margin-bottom: 0.5rem;
+}
+
+.card p {
+  font-size: 1rem;
+  margin: 0;
+}
+
+/* Button */
+.button {
+  display: inline-block;
+  margin-top: 1.5rem;
+  padding: 0.85rem 2rem;
+  background-color: var(--white);
+  color: var(--orange);
+  border-radius: 50px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+#donate .button {
+  background-color: var(--orange);
+  color: var(--white);
+}
+
+#donate .button:hover {
+  background-color: var(--dark-orange);
+}
+
+#contact a {
+  color: var(--orange);
+  font-weight: 600;
+}
+
+/* Footer */
+footer {
+  background-color: var(--navy);
+  color: var(--white);
+  text-align: center;
+  padding: 1.25rem;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 600px) {
+  nav a {
+    margin: 0 0.5rem;
+    font-size: 0.85rem;
+  }
+
+  section {
+    padding: 5rem 6% 2rem;
+  }
+}
