@@ -11,24 +11,22 @@
     href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,600;0,9..40,700;1,9..40,400&family=DM+Serif+Display&display=swap"
     rel="stylesheet"
   />
-  <script src="script.js" defer></script>
 </head>
 <body>
 
   <header>
     <div class="header-inner">
-      <span class="logo">🥫 Canned Food Force</span>
-      <p>Fighting hunger, one can at a time</p>
+      <a href="#hero" class="logo">🥫 Canned Food Force</a>
+      <nav class="header-nav">
+        <a href="#mission" class="nav-btn">Mission</a>
+        <a href="#impact" class="nav-btn">Impact</a>
+        <a href="#help" class="nav-btn">Get Involved</a>
+        <a href="#donate" class="nav-btn">Donate</a>
+        <a href="#about" class="nav-btn">About</a>
+        <a href="#contact" class="nav-btn">Contact</a>
+      </nav>
     </div>
   </header>
-
-  <nav>
-    <a href="#mission">Mission</a>
-    <a href="#impact">Impact</a>
-    <a href="#help">Get Involved</a>
-    <a href="#donate">Donate</a>
-    <a href="#contact">Contact</a>
-  </nav>
 
   <main>
     <section class="hero" id="hero">
@@ -44,6 +42,11 @@
         We organize food drives, partner with local pantries, and deliver shelf-stable meals
         to those who need them most. Every can counts.
       </p>
+      <img
+        src="https://placehold.co/720x420/f0ebe3/1b263b?text=Community+Food+Drive"
+        alt="Placeholder image for a community food drive"
+        class="section-image"
+      />
     </section>
 
     <section id="impact">
@@ -66,6 +69,11 @@
 
     <section id="help">
       <h2>Get Involved</h2>
+      <img
+        src="https://placehold.co/720x420/fff8f0/e85d04?text=Volunteer+Event"
+        alt="Placeholder image for volunteers sorting food donations"
+        class="section-image"
+      />
       <div class="cards">
         <div class="card">
           <h3>Host a Drive</h3>
@@ -89,6 +97,57 @@
         to help us purchase food in bulk. 100% of contributions go directly to hunger relief.
       </p>
       <a href="#" class="button">Give Now</a>
+    </section>
+
+    <section id="about">
+      <h2>About Us</h2>
+      <p>
+        Canned Food Force began in 2019 when our founder, Maria Chen, noticed families in her
+        neighborhood struggling to put meals on the table. What started as a single food drive
+        outside her apartment building grew into a grassroots movement that now serves hundreds
+        of families every month.
+      </p>
+      <p>
+        Maria believed that hunger was a problem communities could solve together — one can,
+        one neighbor, one act of kindness at a time. That belief still drives everything we do.
+      </p>
+      <div class="founder-card">
+        <img
+          src="https://placehold.co/320x320/e85d04/ffffff?text=Founder+Photo"
+          alt="Placeholder portrait for founder Maria Chen"
+          class="founder-photo"
+        />
+        <div class="founder-info">
+          <h3>Maria Chen</h3>
+          <p class="founder-title">Founder & Executive Director</p>
+          <p>
+            Before starting Canned Food Force, Maria spent ten years as a social worker in
+            underserved communities. She saw firsthand how food insecurity affected families
+            of every background and knew she had to do more.
+          </p>
+          <p>
+            Today, Maria leads our team of volunteers and partners with local schools, churches,
+            and businesses to organize drives across the city. When she's not coordinating
+            donations, you'll find her speaking at community events about the power of
+            collective action.
+          </p>
+        </div>
+      </div>
+      <h3 class="about-subheading">What We Believe</h3>
+      <div class="cards">
+        <div class="card">
+          <h3>Community First</h3>
+          <p>Real change happens when neighbors look out for one another. We build local networks that last.</p>
+        </div>
+        <div class="card">
+          <h3>Dignity for All</h3>
+          <p>Everyone deserves access to nutritious food without shame or barriers.</p>
+        </div>
+        <div class="card">
+          <h3>Every Can Counts</h3>
+          <p>No donation is too small. A single can can make the difference in someone's day.</p>
+        </div>
+      </div>
     </section>
 
     <section id="contact">
